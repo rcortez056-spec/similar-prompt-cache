@@ -1,0 +1,40 @@
+{"a": "How do I reset my password?", "b": "how can I reset my password", "same": true}
+{"a": "How do I reset my password?", "b": "How do I reset my password", "same": true}
+{"a": "What is the capital of France?", "b": "What's the capital of France?", "same": true}
+{"a": "What are your opening hours?", "b": "What are your opening hours today?", "same": false}
+{"a": "Where can I download the invoice?", "b": "Where do I download the invoice?", "same": true}
+{"a": "How do I change my email address?", "b": "How can I change my email address?", "same": true}
+{"a": "Please summarize this article.", "b": "Summarize this article please", "same": true}
+{"a": "Explain how a hash chain works", "b": "Explain how a hash chain works please", "same": true}
+{"a": "What is your refund policy?", "b": "What's your refund policy?", "same": true}
+{"a": "How do I cancel my subscription?", "b": "How can I cancel my subscription?", "same": true}
+{"a": "Translate this text into Spanish", "b": "Please translate this text into Spanish", "same": true}
+{"a": "Show me the pricing plans", "b": "Can you show me the pricing plans", "same": true}
+{"a": "How do I export my data?", "b": "How do I export my data to CSV?", "same": false}
+{"a": "Write a short bio for me", "b": "Write me a short bio", "same": true}
+{"a": "What time does the store close?", "b": "What time does the store close today?", "same": false}
+{"a": "cancel my order", "b": "stop my purchase", "same": true}
+{"a": "How do I get my money back?", "b": "What is the refund process?", "same": true}
+{"a": "I forgot my login", "b": "How do I reset my password?", "same": true}
+{"a": "Refund order 123 please", "b": "Refund order 456 please", "same": false}
+{"a": "Summarize this article", "b": "Do not summarize this article", "same": false}
+{"a": "Translate this into Spanish", "b": "Translate this into French", "same": false}
+{"a": "Is the store open on Monday?", "b": "Is the store open on Sunday?", "same": false}
+{"a": "How do I reset my password?", "b": "How do I reset my router?", "same": false}
+{"a": "What is the capital of France?", "b": "What is the capital of Spain?", "same": false}
+{"a": "Delete my account", "b": "Do not delete my account", "same": false}
+{"a": "Send the report to Anna", "b": "Send the report to Ben", "same": false}
+{"a": "Book a table for 2 at 7pm", "b": "Book a table for 4 at 7pm", "same": false}
+{"a": "Write a poem about the sea", "b": "Write a poem about the moon", "same": false}
+{"a": "How do I export my data?", "b": "How do I delete my data?", "same": false}
+{"a": "What is your refund policy?", "b": "What is your shipping policy?", "same": false}
+{"a": "Show the January sales", "b": "Show the February sales", "same": false}
+{"a": "Convert 10 USD to EUR", "b": "Convert 10 EUR to USD", "same": false}
+{"a": "Reply with \"yes\"", "b": "Reply with \"no\"", "same": false}
+{"a": "List the top 5 customers", "b": "List the top 10 customers", "same": false}
+{"a": "Explain recursion", "b": "Explain recursion to a five year old", "same": false}
+{"a": "Is it safe to take this?", "b": "Is it not safe to take this?", "same": false}
+{"a": "What is the weather in Paris?", "b": "What is the weather in Paris, Texas?", "same": false}
+{"a": "Fix the bug in login", "b": "Fix the bug in logout", "same": false}
+{"a": "Give me a summary of chapter 3", "b": "Give me a summary of chapter 4", "same": false}
+{"a": "Which plan is cheaper?", "b": "Which plan is better?", "same": false}

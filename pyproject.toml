@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "similar-prompt-cache"
+version = "0.1.0"
+description = "Reuse an answer when a new prompt is nearly the same as one already answered, and refuse near matches that would be wrong."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Ramon Cortez" }]
+dependencies = []
+
+[project.scripts]
+similar-prompt-cache = "similar_prompt_cache.cli:main"
+
+[tool.setuptools]
+packages = ["similar_prompt_cache"]

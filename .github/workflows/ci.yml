@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11", "3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Install the package
+        run: python -m pip install .
+      - name: Run tests
+        run: python -W error -m unittest discover -s tests -t . -v
+      - name: Run the demo
+        run: python examples/demo.py
+      - name: Check the shipped pairs
+        run: python -m similar_prompt_cache eval examples/pairs.jsonl
